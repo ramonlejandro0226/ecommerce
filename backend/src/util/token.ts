@@ -16,4 +16,6 @@ export const createToken = (userId: number, role: string) =>
     >,
   });
 
+
+ 
 export const verifyToken = (token: string) => jwt.verify(token, secret);
